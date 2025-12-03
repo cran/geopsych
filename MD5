@@ -1,0 +1,11 @@
+bf50f5b7d999387314f53738629d86c9 *DESCRIPTION
+c77a2326aefaa696d67da56d34a21707 *NAMESPACE
+11cadbfdd177ef8d040c540eb7248d39 *R/bw_gwalpha.R
+fbc4bfa1e2b2d1aa99415b5260c8920f *R/gwalpha.R
+0cac090d5b6b4d5be44b15272241eda6 *R/sum_gwalpha.R
+a61e25824bf9419cc7fd7d1c41c29190 *README.md
+b94bcc5d9fbd40360ebe351aa53a4645 *data/bes2011.rda
+084364f81a6296ef34e064670ae2aaf0 *man/bes2011.Rd
+74044484046ec7347e0436289e7ce779 *man/bw_gwalpha.Rd
+279bad64bea4f9f40b29f38e1c361b6d *man/gwalpha.Rd
+ce06d7aaf1a1e46785abb654c4a997e3 *man/sum_gwalpha.Rd
